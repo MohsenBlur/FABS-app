@@ -30,13 +30,23 @@ and the PC. It's off by default. If it doesn't work on your network, copying car
 
 ### Where are my backups?
 
-In the folder you choose. To put every phone's backup in one place, set **Settings › Where new backups go**: each
-phone then gets its own folder there. Each phone's files keep their folder structure (DCIM, Pictures, Download, …), so you can
+In a folder named after the phone (for example `Pixel 8`) inside the folder you choose. To put every phone's backup in
+one place, set **Settings › Where new backups go**. Each phone's files keep their folder structure (DCIM, Pictures, Download, …), so you can
 open them in File Explorer like any other files. A hidden `.fat` folder inside holds FABS's own records; leave it
 there so that updates and checks work.
 
+You can move or rename a backup folder in File Explorer. FABS then shows its card as gone: click **Find the moved
+folder…** on the card (or **Open a backup or archive…**) and pick the folder at its new place. The card moves there,
+and the next update still copies only what is new.
+
 An archive is saved in a new folder of its own inside the folder you choose, as one file or a few parts. To look at
 its files, open it with 7-Zip (see "How do I open an archive without FABS?").
+
+### Can I back up only some folders?
+
+Yes: choose **Let me choose** and tick the folders you want. FABS remembers your choice for that phone, so the next
+backup starts from it. With **Back up new folders too** ticked, folders that appear on the phone later (a new app's
+folder, for example) are backed up as well, and only the folders you untick are left out.
 
 ### Some file names look different on the PC.
 
@@ -46,6 +56,16 @@ report. When you put the backup back on a phone, the original names are used aga
 name that has to change is listed in the report.
 
 An archive keeps every name exactly; see "Why do some names change when I open the archive in Windows?".
+
+### How do I put my files on a new phone?
+
+On the start screen, click **Put back on a phone…** on the backup's card. First you choose the folders, then you
+connect the phone (the old one or a new one). FABS then looks at the phone and shows, folder by folder, which file
+names are already taken there and which files the phone already has. Nothing is written until you press **Put the
+files on the phone…**.
+
+Nothing on the phone is deleted or replaced. If the phone has a different file with the same name, both are kept: the
+backup's copy gets a few words added to its name. Files the phone already has are not copied again.
 
 ### Can I pause a backup?
 
